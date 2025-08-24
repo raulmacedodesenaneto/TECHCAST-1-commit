@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podcast Estilo Spotify</title>
+    <link rel="stylesheet" href="tela.css">
+</head>
+<body>
+    <header>
+        <h1>Podcast Estilo Spotify</h1>
+        <p>Explore os melhores episódios de podcasts</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" class="search-input" placeholder="Pesquisar episódios...">
+    </div>
+    
+    <div class="container">
+        <section class="highlight-section">
+            <h2>Episódio em Destaque</h2>
+            <div class="episode-card">
+                <img src="https://via.placeholder.com/150" alt="Episódio Destaque" class="episode-image">
+                <div class="episode-info">
+                    <h3>A História do Universo: Do Big Bang aos Dias Atuais</h3>
+                    <p>Neste episódio especial, exploramos a fascinante história do universo desde seus primórdios até os dias atuais.</p>
+                    <div class="player">
+                        <audio controls style="width: 100%">
+                            <source src="episode_highlight.mp3" type="audio/mpeg">
+                            Seu navegador não suporta o elemento de áudio.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="episodios">
+            <h2>Episódios Recentes</h2>
+            <div class="episode-card">
+                <img src="https://via.placeholder.com/150" alt="Episódio 1" class="episode-image">
+                <div class="episode-info">
+                    <h3>O Futuro da Inteligência Artificial</h3>
+                    <p>Discutimos como a IA está moldando nosso futuro e suas implicações éticas.</p>
+                    <div class="player">
+                        <audio controls style="width: 100%">
+                            <source src="episode1.mp3" type="audio/mpeg">
+                            Seu navegador não suporta o elemento de áudio.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="episode-card">
+                <img src="https://via.placeholder.com/150" alt="Episódio 2" class="episode-image">
+                <div class="episode-info">
+                    <h3>Mitologia Comparada: Deuses e Heróis</h3>
+                    <p>Uma jornada através das mitologias do mundo, explorando paralelos entre diferentes culturas.</p>
+                    <div class="player">
+                        <audio controls style="width: 100%">
+                            <source src="episode2.mp3" type="audio/mpeg">
+                            Seu navegador não suporta o elemento de áudio.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="episode-card">
+                <img src="https://via.placeholder.com/150" alt="Episódio 3" class="episode-image">
+                <div class="episode-info">
+                    <h3>Economia para Não Economistas</h3>
+                    <p>Explicamos conceitos econômicos complexos de forma simples e acessível.</p>
+                    <div class="player">
+                        <audio controls style="width: 100%">
+                            <source src="episode3.mp3" type="audio/mpeg">
+                            Seu navegador não suporta o elemento de áudio.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="recommendations">
+            <h2>Recomendações</h2>
+            <div class="recommendation-card">
+                <img src="https://via.placeholder.com/100" alt="Recomendação 1" class="recommendation-image">
+                <div class="recommendation-info">
+                    <h4>Podcast sobre Tecnologia</h4>
+                    <p>Descubra as últimas tendências em tecnologia e inovação.</p>
+                </div>
+            </div>
+            <div class="recommendation-card">
+                <img src="https://via.placeholder.com/100" alt="Recomendação 2" class="recommendation-image">
+                <div class="recommendation-info">
+                    <h4>Histórias de Vida</h4>
+                    <p>Entrevistas inspiradoras com pessoas de diferentes origens.</p>
+                </div>
+            </div>
+            <div class="recommendation-card">
+                <img src="https://via.placeholder.com/100" alt="Recomendação 3" class="recommendation-image">
+                <div class="recommendation-info">
+                    <h4>Saúde e Bem-Estar</h4>
+                    <p>Dicas e conselhos para uma vida saudável e equilibrada.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias">
+            <h2>Categorias</h2>
+            <div class="categories" id="categoryList">
+                <div class="category">Ciência</div>
+                <div class="category">Tecnologia</div>
+                <div class="category">História</div>
+                <div class="category">Filosofia</div>
+                <div class="category">Arte</div>
+                <div class="category">Saúde</div>
+            </div>
+            <div class="add-category-container">
+                <input type="text" class="add-category-input" id="newCategory" placeholder="Adicionar nova categoria...">
+                <button class="add-category-button" onclick="addCategory()">Adicionar</button>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>© <span id="currentYear"></span> Podcast Estilo Spotify. Todos os direitos reservados.</p>
+    </footer>
+
+    <nav>
+        <ul>
+            <li><a href="#episodios">Episódios</a></li>
+            <li><a href="#categorias">Categorias</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <script src="tela.js"></script>
+</body>
+</html>

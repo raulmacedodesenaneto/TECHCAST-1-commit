@@ -1,0 +1,28 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - TechCast</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1 class="title">TechCast 🎙️</h1>
+      <form id="loginForm" aria-label="Formulário de Login">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="seuemail@exemplo.com" required aria-required="true" />
+
+        <label for="password">Senha</label>
+        <input type="password" id="password" placeholder="Digite sua senha" required aria-required="true" />
+
+        <button type="submit">Entrar</button>
+        <p class="register">Não tem conta? <a href="#">Cadastre-se</a></p>
+        <div class="loading" id="loadingIndicator">Carregando...</div>
+      </form>
+    </div>
+  </div>
+  <script src="login.js"></script>
+</body>
+</html>
